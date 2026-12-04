@@ -1,0 +1,42 @@
+# GoLand / VSCode
+.idea/
+.vscode/
+*.iml
+
+# Go
+*.exe
+*.test
+*.out
+/go.work
+
+# React / Vite
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python / PySpark
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+
+# 日志
+log/
+logs/
+*.log
+
+# 数据库配置及敏感信息
+/Conf/db.yaml
+/Conf/db.yml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 系统文件
+.DS_Store
+Thumbs.db
