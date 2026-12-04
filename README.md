@@ -287,7 +287,29 @@ npm run build
 
 ## 10. 项目展示
 
-当前 README 尚未添加真实运行截图，后续可补充市场分析大屏、类型分析、聚类散点图、趋势预测、开发顾问和游戏社区页面的截图。
+### 10.1 登录页面
+
+![登录页面](docs/screenshots/login.webp)
+
+### 10.2 注册页面
+
+![注册页面](docs/screenshots/register.webp)
+
+### 10.3 宏观市场趋势
+
+![宏观市场趋势](docs/screenshots/dashboard.webp)
+
+### 10.4 游戏类型聚类与深度分析
+
+![游戏类型聚类与深度分析](docs/screenshots/genre.webp)
+
+### 10.5 AI 游戏发行顾问
+
+![AI 游戏发行顾问](docs/screenshots/advisor.webp)
+
+### 10.6 游戏广场
+
+![游戏广场](docs/screenshots/community.webp)
 
 ## 11. 安全与后续改进
 
