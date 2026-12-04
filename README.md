@@ -303,4 +303,4 @@ npm run build
 - 项目仓库：[Steam_data_visualization](https://github.com/HoYaL1/Steam_data_visualization)
 - 项目性质：毕业设计 / 学习与研究实践
 
-本项目用于学习、数据分析及软件工程实践。Steam 为 Valve 的游戏平台，本项目并非 Steam 官方产品。数据集的来源链接及使用许可需由维护者进一步补充；仓库当前未声明独立的软件开源许可证。
+本项目用于学习、数据分析及软件工程实践。Steam 为 Valve 的游戏平台，本项目并非 Steam 官方产品。数据集来源于Kaggle平台公开数据https://www.kaggle.com/datasets/artermiloff/steam-games-dataset。
